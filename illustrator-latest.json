@@ -3,7 +3,7 @@
   "product": "illustrator",
   "version": "1.0.37",
   "tag": "ai-v1.0.37",
-  "publishedAt": "2026-12-07T07:35:43.671Z",
+  "publishedAt": "2026-12-07T08:17:34.869Z",
   "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.37",
   "notes": "Illustrator AI 助手 v1.0.37\n- 新增免费闭源 GitHub Releases 一键检查与自动静默升级（自动识别本机系统代理与 SHA-256 校验）\n- 设置页新增致谢栏",
   "assets": {
