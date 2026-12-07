@@ -1,0 +1,32 @@
+================================================================
+  GitHub 免费闭源自动更新 · 首次建仓与发版 3 步指南
+================================================================
+
+默认更新仓库：InkMore-AACC/adobe-ai-assistant-releases
+本地发版仓目录：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-github-release-repo
+
+【第 1 步】把本空仓库发布到你的 GitHub（仅首次需要，全程零源码）
+  1. 在已打开的 GitHub Desktop 中点击：File -> Add Local Repository...
+  2. 选择文件夹：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-github-release-repo
+  3. 点击右上角「Publish repository」：
+     - Name 填写：adobe-ai-assistant-releases
+     - 取消勾选「Keep this code private」（必须设为 Public，朋友无需登录即可自动更新）
+     - 点击 Publish repository。
+
+【第 2 步】上传安装包到 GitHub Releases（每次发新版只需 30 秒）
+  1. 浏览器打开：https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/new
+  2. 发布 Photoshop AI 助手 v0.9.17：
+     - Tag 填：ps-v0.9.17
+     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.17\Photoshop-AI-Assistant-Setup-v0.9.17-win64.exe
+     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.17\Photoshop-AI-Assistant-v0.9.17-macos.zip
+     - 点 Publish release
+  3. 发布 Illustrator AI 助手 v1.0.37：
+     - Tag 填：ai-v1.0.37
+     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.37\Illustrator-AI-Assistant-v1.0.37-Windows-Setup.exe
+     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.37\Illustrator-AI-Assistant-v1.0.37-macOS.zip
+     - 点 Publish release
+
+【第 3 步】把新版清单推上去（GitHub Desktop 点 1 下 Push）
+  - 以后每次打包新版本，运行 node scripts/publish-github-release.mjs 会自动刷新
+    photoshop-latest.json 和 illustrator-latest.json 的版本号和 SHA-256，
+    在 GitHub Desktop 点一下 Commit + Push，朋友打开软件点「检查更新」就能一键升级！
