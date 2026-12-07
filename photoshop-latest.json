@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "product": "photoshop",
+  "version": "0.9.17",
+  "tag": "ps-v0.9.17",
+  "publishedAt": "2026-12-07T07:35:43.671Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.17",
+  "notes": "Photoshop AI 助手 v0.9.17\n- 2.5D 实时重打光全面进化：双核 MoGe-2 + Marigold-E2E-FT-Normals 深度断层与高保真法线，精简为「高精度 / 低精度」两档同源方案\n- 新增画幅外 3 倍自由布光（「画外舞台」全景缩放、右侧 X/Y 滑杆、大半径 6.5 与回画框中心）\n- Gobo 灯光贴图新增 3D 空间深度断层真实投影与远景景深隔离，默认 100% 保留原图清晰纹理\n- 新增免费闭源 GitHub Releases 一键检查与自动静默升级（自动识别本机系统代理与 SHA-256 校验）\n- 设置页新增致谢栏",
+  "assets": {
+    "win64": {
+      "filename": "Photoshop-AI-Assistant-Setup-v0.9.17-win64.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.17/Photoshop-AI-Assistant-Setup-v0.9.17-win64.exe",
+      "bytes": 46321967,
+      "sha256": "b90eb37b92bf004684344c1fe0d07e1317fee8f44d23d50745d4ad351114a002"
+    },
+    "macos": {
+      "filename": "Photoshop-AI-Assistant-v0.9.17-macos.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.17/Photoshop-AI-Assistant-v0.9.17-macos.zip",
+      "bytes": 123545835,
+      "sha256": "45aa976ef210e996cdeb3cda5313b2dd6de7dc9c3e065c05a552b14e6ac852af"
+    }
+  }
+}
