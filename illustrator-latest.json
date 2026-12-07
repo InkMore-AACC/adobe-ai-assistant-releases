@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "product": "illustrator",
+  "version": "1.0.37",
+  "tag": "ai-v1.0.37",
+  "publishedAt": "2026-12-07T07:35:43.671Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.37",
+  "notes": "Illustrator AI 助手 v1.0.37\n- 新增免费闭源 GitHub Releases 一键检查与自动静默升级（自动识别本机系统代理与 SHA-256 校验）\n- 设置页新增致谢栏",
+  "assets": {
+    "win64": {
+      "filename": "Illustrator-AI-Assistant-v1.0.37-Windows-Setup.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.37/Illustrator-AI-Assistant-v1.0.37-Windows-Setup.exe",
+      "bytes": 46106253,
+      "sha256": "a2848a8222daf5eff5a3e225a426b04802426977097e19d12b293d6711e4e7f9"
+    },
+    "macos": {
+      "filename": "Illustrator-AI-Assistant-v1.0.37-macOS.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.37/Illustrator-AI-Assistant-v1.0.37-macOS.zip",
+      "bytes": 108672293,
+      "sha256": "d4c4174447194f10f3f96be62508177a5112850ff67d8a569ef9c70a7e0e44f5"
+    }
+  }
+}
