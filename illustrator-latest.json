@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "illustrator",
-  "version": "1.0.42",
-  "tag": "ai-v1.0.42",
-  "publishedAt": "2026-12-08T10:25:58.575Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.42",
-  "notes": "Illustrator AI 助手 v1.0.42\n- 多智能体并行模式升级：首屏注入轻量化并发派发工具与参数自愈，开启「⚡ 并行」自动拉起多智能体并行看板\n- 连接向导与引擎识别加固：单引擎精准登录轮询，新增 Microsoft Store 版 Codex 与 API Key 模式支持，拦截安装包与系统商店空壳防循环弹窗\n- 兼容与体验提升：旧版 CEP (Chromium 61+) 全面兼容、参考图 SHA-256 防元数据漂移误报、支持安全删除对话项目文件夹\n- 授权与 macOS 安装修复：根治机器码环境漂移误锁 14 天试用并自动解救旧误锁设备，修复 macOS Apple Silicon 下 sharp/libvips 动态库加载拦截",
+  "version": "1.0.43",
+  "tag": "ai-v1.0.43",
+  "publishedAt": "2026-12-08T11:00:17.034Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.43",
+  "notes": "Illustrator AI 助手 v1.0.43\n- 加固 Gemini CLI 零进程静默检测与模型拉取防弹浏览器守卫，新增免浏览器直接填写 Gemini API Key 及多引擎密钥增量合并\n- 多智能体并行模式升级：首屏注入轻量化并发派发工具与参数自愈，开启「⚡ 并行」自动拉起多智能体并行看板\n- 连接向导与引擎识别加固：单引擎精准登录轮询，新增 Microsoft Store 版 Codex 与 API Key 模式支持，拦截安装包与系统商店空壳防循环弹窗\n- 兼容与体验提升：旧版 CEP (Chromium 61+) 全面兼容、参考图 SHA-256 防元数据漂移误报、支持安全删除对话项目文件夹\n- 授权与 macOS 安装修复：根治机器码环境漂移误锁 14 天试用并自动解救旧误锁设备，修复 macOS Apple Silicon 下 sharp/libvips 动态库加载拦截",
   "assets": {
     "win64": {
-      "filename": "Illustrator-AI-Assistant-v1.0.42-Windows-Setup.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.42/Illustrator-AI-Assistant-v1.0.42-Windows-Setup.exe",
-      "bytes": 46129926,
-      "sha256": "4c16d02cce0874b9de7d92f3ddfc901e810cb2e44d9c9161455e1ea35063859b"
+      "filename": "Illustrator-AI-Assistant-v1.0.43-Windows-Setup.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.43/Illustrator-AI-Assistant-v1.0.43-Windows-Setup.exe",
+      "bytes": 46131780,
+      "sha256": "8009b6caa167bdfc0bd9c508aa1469bd93ea08e8d7768cb8729a8ca35d7ac289"
     },
     "macos": {
-      "filename": "Illustrator-AI-Assistant-v1.0.42-macOS.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.42/Illustrator-AI-Assistant-v1.0.42-macOS.zip",
-      "bytes": 108710561,
-      "sha256": "989a5e278f276227674664948eac60e1ecfc21a01280b40d491ab3e27175a09d"
+      "filename": "Illustrator-AI-Assistant-v1.0.43-macOS.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.43/Illustrator-AI-Assistant-v1.0.43-macOS.zip",
+      "bytes": 108711416,
+      "sha256": "2d39d7642af07a2e88f1378a681b155bc522341e0756f9ad40c4ad34ec7cc509"
     }
   }
 }
