@@ -15,19 +15,19 @@
 
 【第 2 步】上传安装包到 GitHub Releases（每次发新版只需 30 秒）
   1. 浏览器打开：https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/new
-  2. 发布 Photoshop AI 助手 v0.9.24：
-     - Tag 填：ps-v0.9.24
-     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.24\Photoshop-AI-Assistant-Setup-v0.9.24-win64.exe
-     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.24\Photoshop-AI-Assistant-v0.9.24-macos.zip
-     - 拖入 AI 使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.24\Photoshop AI助手-AI使用说明.md（建议命名为 Photoshop-AI-Assistant-v0.9.24-AI-Manual.md）
-     - 拖入设计师使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.24\Photoshop AI助手-设计师使用说明.docx（建议命名为 Photoshop-AI-Assistant-v0.9.24-Designer-Manual.docx）
+  2. 发布 Photoshop AI 助手 v0.9.25：
+     - Tag 填：ps-v0.9.25
+     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.25\Photoshop-AI-Assistant-Setup-v0.9.25-win64.exe
+     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.25\Photoshop-AI-Assistant-v0.9.25-macos.zip
+     - 拖入 AI 使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.25\Photoshop AI助手-AI使用说明.md（建议命名为 Photoshop-AI-Assistant-v0.9.25-AI-Manual.md）
+     - 拖入设计师使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist\photoshop-ai-assistant-v0.9.25\Photoshop AI助手-设计师使用说明.docx（建议命名为 Photoshop-AI-Assistant-v0.9.25-Designer-Manual.docx）
      - 点 Publish release
-  3. 发布 Illustrator AI 助手 v1.0.44：
-     - Tag 填：ai-v1.0.44
-     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.44\Illustrator-AI-Assistant-v1.0.44-Windows-Setup.exe
-     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.44\Illustrator-AI-Assistant-v1.0.44-macOS.zip
-     - 拖入 AI 使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.44\Illustrator AI助手-AI使用说明.md（建议命名为 Illustrator-AI-Assistant-v1.0.44-AI-Manual.md）
-     - 拖入设计师使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.44\Illustrator AI助手-设计师使用说明.docx（建议命名为 Illustrator-AI-Assistant-v1.0.44-Designer-Manual.docx）
+  3. 发布 Illustrator AI 助手 v1.0.45：
+     - Tag 填：ai-v1.0.45
+     - 拖入 Windows 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.45\Illustrator-AI-Assistant-v1.0.45-Windows-Setup.exe
+     - 拖入 macOS 安装包：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.45\Illustrator-AI-Assistant-v1.0.45-macOS.zip
+     - 拖入 AI 使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.45\Illustrator AI助手-AI使用说明.md（建议命名为 Illustrator-AI-Assistant-v1.0.45-AI-Manual.md）
+     - 拖入设计师使用说明：D:\Talk\codex\_projects\ChatGPT\分层画布-Studio\dist-release\illustrator-ai-assistant-v1.0.45\Illustrator AI助手-设计师使用说明.docx（建议命名为 Illustrator-AI-Assistant-v1.0.45-Designer-Manual.docx）
      - 点 Publish release
 
 【第 3 步】把新版清单推上去（GitHub Desktop 点 1 下 Push）
