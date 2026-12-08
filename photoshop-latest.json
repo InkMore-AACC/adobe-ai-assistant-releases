@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "photoshop",
-  "version": "0.9.23",
-  "tag": "ps-v0.9.23",
-  "publishedAt": "2026-12-08T11:00:17.034Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.23",
-  "notes": "Photoshop AI 助手 v0.9.23\n- 修复 Gemini CLI 未登录时状态检测反复弹出浏览器登录页的问题：改为纯本地零进程静默校验，关闭登录弹窗即刻停止后台轮询，并新增免浏览器直接填写 Gemini API Key 入口\n- 多智能体并行模式升级：首屏注入轻量化并发派发工具与参数自愈，开启「⚡ 并行」自动拉起多智能体并行看板\n- 连接向导与引擎识别加固：单引擎精准登录轮询，新增 Microsoft Store 版 Codex 与 API Key 模式支持，拦截安装包与系统商店空壳防循环弹窗\n- 兼容与稳定性提升：旧版 CEP (Chromium 61+) 全面兼容、参考图 SHA-256 防元数据漂移误报、UXP 选文件免超时、支持安全删除对话项目文件夹\n- 授权与 macOS 安装修复：根治机器码环境漂移误锁试用并自动恢复正常试用期，修复 macOS Apple Silicon 下 sharp/libvips 动态库隔离拦截",
+  "version": "0.9.24",
+  "tag": "ps-v0.9.24",
+  "publishedAt": "2026-12-08T20:21:09.226Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.24",
+  "notes": "Photoshop AI 助手 v0.9.24\n- 多同名文档精确寻址：UXP 极速通道、MCP 与画布协调器统一按文档唯一 nativeId + 磁盘路径强绑定，彻底根治多个同名 document.psd 跨文档误写，并内置画板防错位与免重启 PS 同名兼容护栏\n- 多智能体并行稳定性大升级：分段心跳调整为 110 秒（彻底消除 Antigravity 等 MCP 客户端 3 分钟单次调用假阻断），新增防重复重开保护与 45 秒模态拖动宽容度\n- 滑动活跃看门狗超时与中文诊断：将 30 分钟固定总时长死限升级为活跃自动续期看门狗（安全上限 2 小时），彻底消灭英文 The operation was aborted due to timeout 报错\n- 原生选文件与拖入文件夹修复：Windows 原生选择框 Win32 HWND 模态置顶防遮挡、拖入文件夹 0 拷贝指纹还原真实目录引用，同步修复 macOS 2.5D 重打光本地选图无响应\n- 附件容量大幅升级：单次附件上限放宽至 64 个（原路径零拷贝不限体积），视觉大图支持 24 张且 >4 MiB 自动内存轻量化传给模型同时 100% 保留磁盘高清原图",
   "assets": {
     "win64": {
-      "filename": "Photoshop-AI-Assistant-Setup-v0.9.23-win64.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.23/Photoshop-AI-Assistant-Setup-v0.9.23-win64.exe",
-      "bytes": 46352841,
-      "sha256": "bc785577019cc3ae8bfe1086082192f5fe39ac37abd74f113263c7239c5bd4e1"
+      "filename": "Photoshop-AI-Assistant-Setup-v0.9.24-win64.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.24/Photoshop-AI-Assistant-Setup-v0.9.24-win64.exe",
+      "bytes": 46369461,
+      "sha256": "4aa5a506b9e6316d1ad8a14ce3036aa1de10d18a8f6a6805585ce2dd599521dd"
     },
     "macos": {
-      "filename": "Photoshop-AI-Assistant-v0.9.23-macos.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.23/Photoshop-AI-Assistant-v0.9.23-macos.zip",
-      "bytes": 123591646,
-      "sha256": "b211985f51a5a664ecdce63c9cc0465bba147fbaedf73fc40325a534eff640bc"
+      "filename": "Photoshop-AI-Assistant-v0.9.24-macos.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.24/Photoshop-AI-Assistant-v0.9.24-macos.zip",
+      "bytes": 123619345,
+      "sha256": "ffe5d4d1e18101515c6d954a8570d6d048c34b51ae67be0ac720cd6af9a69d07"
     }
   }
 }

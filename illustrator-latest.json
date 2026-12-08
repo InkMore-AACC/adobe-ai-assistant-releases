@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "illustrator",
-  "version": "1.0.43",
-  "tag": "ai-v1.0.43",
-  "publishedAt": "2026-12-08T11:00:17.034Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.43",
-  "notes": "Illustrator AI 助手 v1.0.43\n- 加固 Gemini CLI 零进程静默检测与模型拉取防弹浏览器守卫，新增免浏览器直接填写 Gemini API Key 及多引擎密钥增量合并\n- 多智能体并行模式升级：首屏注入轻量化并发派发工具与参数自愈，开启「⚡ 并行」自动拉起多智能体并行看板\n- 连接向导与引擎识别加固：单引擎精准登录轮询，新增 Microsoft Store 版 Codex 与 API Key 模式支持，拦截安装包与系统商店空壳防循环弹窗\n- 兼容与体验提升：旧版 CEP (Chromium 61+) 全面兼容、参考图 SHA-256 防元数据漂移误报、支持安全删除对话项目文件夹\n- 授权与 macOS 安装修复：根治机器码环境漂移误锁 14 天试用并自动解救旧误锁设备，修复 macOS Apple Silicon 下 sharp/libvips 动态库加载拦截",
+  "version": "1.0.44",
+  "tag": "ai-v1.0.44",
+  "publishedAt": "2026-12-08T20:21:09.226Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.44",
+  "notes": "Illustrator AI 助手 v1.0.44\n- 多智能体并行稳定性大升级：分段心跳调整为 110 秒（彻底消除 Antigravity 等 MCP 客户端 3 分钟单次调用假阻断）并新增防重复重开保护\n- 滑动活跃看门狗超时与中文诊断：将 30 分钟固定总时长死限升级为活跃自动续期看门狗（安全上限 2 小时），彻底消灭英文 The operation was aborted due to timeout 报错\n- 原生选文件窗口置顶修复：Windows 原生选择框 Win32 HWND 模态置顶防遮挡、支持重复点击唤醒置顶并补齐双端路由白名单\n- 附件容量大幅升级：单次附件上限放宽至 64 个、文本按需分页预算提至 512 KiB、剪贴板粘贴提至 32 MiB，视觉大图 >4 MiB 自动内存轻量化同时保留 100% 磁盘原图\n- 延续 Gemini CLI 零进程静默检测、机器码授权防漂移修复与 macOS Apple Silicon 动态库兼容",
   "assets": {
     "win64": {
-      "filename": "Illustrator-AI-Assistant-v1.0.43-Windows-Setup.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.43/Illustrator-AI-Assistant-v1.0.43-Windows-Setup.exe",
-      "bytes": 46131780,
-      "sha256": "8009b6caa167bdfc0bd9c508aa1469bd93ea08e8d7768cb8729a8ca35d7ac289"
+      "filename": "Illustrator-AI-Assistant-v1.0.44-Windows-Setup.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.44/Illustrator-AI-Assistant-v1.0.44-Windows-Setup.exe",
+      "bytes": 46140208,
+      "sha256": "b726e81a0997b3341e5c1f8f33aac1fbd595d4910513393f94c86a67fb101072"
     },
     "macos": {
-      "filename": "Illustrator-AI-Assistant-v1.0.43-macOS.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.43/Illustrator-AI-Assistant-v1.0.43-macOS.zip",
-      "bytes": 108711416,
-      "sha256": "2d39d7642af07a2e88f1378a681b155bc522341e0756f9ad40c4ad34ec7cc509"
+      "filename": "Illustrator-AI-Assistant-v1.0.44-macOS.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.44/Illustrator-AI-Assistant-v1.0.44-macOS.zip",
+      "bytes": 108726762,
+      "sha256": "aafd796ba433e01ca19d18fed8e68980fa7f66a309e71ebce2dd1ff8a7534d3e"
     }
   }
 }
