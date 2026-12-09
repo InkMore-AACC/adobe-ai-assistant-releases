@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "illustrator",
-  "version": "1.0.45",
-  "tag": "ai-v1.0.45",
-  "publishedAt": "2026-12-08T21:55:09.447Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.45",
-  "notes": "Illustrator AI 助手 v1.0.45\n- 多智能体并行稳定性大升级：分段心跳调整为 110 秒（彻底消除 Antigravity 等 MCP 客户端 3 分钟单次调用假阻断）并新增防重复重开保护\n- 滑动活跃看门狗超时与中文诊断：将 30 分钟固定总时长死限升级为活跃自动续期看门狗（安全上限 2 小时），彻底消灭英文 The operation was aborted due to timeout 报错\n- 原生选文件窗口置顶修复：Windows 原生选择框 Win32 HWND 模态置顶防遮挡、支持重复点击唤醒置顶并补齐双端路由白名单\n- 附件容量大幅升级：单次附件上限放宽至 64 个、文本按需分页预算提至 512 KiB、剪贴板粘贴提至 32 MiB，视觉大图 >4 MiB 自动内存轻量化同时保留 100% 磁盘原图\n- 延续 Gemini CLI 零进程静默检测、机器码授权防漂移修复与 macOS Apple Silicon 动态库兼容",
+  "version": "1.0.46",
+  "tag": "ai-v1.0.46",
+  "publishedAt": "2026-12-09T09:09:41.051Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.46",
+  "notes": "Illustrator AI 助手 v1.0.46\n- WorkBuddy / CodeBuddy 兼容与本机服务彻底自愈：兼容新版 WorkBuddy / CodeBuddy CLI `$wbEncrypted` 静态加密凭据与 `5.12.3` 桌面入口识别，彻底修复一键登录终端句柄继承与 `FileChannel` 并发非阻塞（消除「本机服务未响应」），新增 Windows `service-guardian` 后台守护自愈与面板开机自动重连，修复重启后「连接状态：结果未确认」永久卡死，Codex 握手防杂讯并支持离线直开日志目录\n- 多智能体并行稳定性大升级：分段心跳调整为 110 秒（彻底消除 Antigravity 等 MCP 客户端 3 分钟单次调用假阻断）并新增防重复重开保护\n- 滑动活跃看门狗超时与中文诊断：将 30 分钟固定总时长死限升级为活跃自动续期看门狗（安全上限 2 小时），彻底消灭英文 The operation was aborted due to timeout 报错\n- 原生选文件窗口置顶修复：Windows 原生选择框 Win32 HWND 模态置顶防遮挡、支持重复点击唤醒置顶并补齐双端路由白名单\n- 附件容量大幅升级：单次附件上限放宽至 64 个、文本按需分页预算提至 512 KiB、剪贴板粘贴提至 32 MiB，视觉大图 >4 MiB 自动内存轻量化同时保留 100% 磁盘原图\n- 延续 Gemini CLI 零进程静默检测、机器码授权防漂移修复与 macOS Apple Silicon 动态库兼容",
   "assets": {
     "win64": {
-      "filename": "Illustrator-AI-Assistant-v1.0.45-Windows-Setup.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.45/Illustrator-AI-Assistant-v1.0.45-Windows-Setup.exe",
-      "bytes": 46140477,
-      "sha256": "2cbba954b067310638cce366a8c0b42ac506a2ee582a679abe53cd47217b2fd7"
+      "filename": "Illustrator-AI-Assistant-v1.0.46-Windows-Setup.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.46/Illustrator-AI-Assistant-v1.0.46-Windows-Setup.exe",
+      "bytes": 46154819,
+      "sha256": "1c2339555604d39cc4adfff3c7e2db734b5beee58d79ef78719d68744812c06f"
     },
     "macos": {
-      "filename": "Illustrator-AI-Assistant-v1.0.45-macOS.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.45/Illustrator-AI-Assistant-v1.0.45-macOS.zip",
-      "bytes": 108726764,
-      "sha256": "82874cdcfaeaa98db95c56a1bfa7aac7f3fd4a28618da4fe47850c24180f05c8"
+      "filename": "Illustrator-AI-Assistant-v1.0.46-macOS.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.46/Illustrator-AI-Assistant-v1.0.46-macOS.zip",
+      "bytes": 108735712,
+      "sha256": "7ace8ff8a06b2f9d7006c508d0427cedf4754f13a0af1ea7f763a22f2b7a1fb2"
     }
   }
 }
