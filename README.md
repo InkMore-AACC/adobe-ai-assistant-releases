@@ -1,9 +1,18 @@
-# Adobe AI Assistant Releases
+# Adobe AI 助手
 
-本仓库仅用于分发 **Photoshop AI 助手** 与 **Illustrator AI 助手** 的正式安装包与自动更新清单（不包含源代码）。
+这里提供 Photoshop 和 Illustrator AI 助手的安装包、使用说明和自动更新清单。
 
 ## 最新版本
-- **Photoshop AI 助手**: `v0.9.26` (Tag: `ps-v0.9.26`)
-- **Illustrator AI 助手**: `v1.0.46` (Tag: `ai-v1.0.46`)
 
-在软件内「设置 → 连接 → 软件版本与自动更新」点击「检查更新」即可自动下载校验并静默升级。
+| 助手 | Windows x64 | macOS |
+| --- | --- | --- |
+| [Photoshop AI 助手 v0.9.36](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.36) | [下载安装程序](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.36/Photoshop-AI-Assistant-Setup-v0.9.36-win64.exe) | [下载 ZIP](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.36/Photoshop-AI-Assistant-v0.9.36-macos.zip) |
+| [Illustrator AI 助手 v1.0.56](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.56) | [下载安装程序](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.56/Illustrator-AI-Assistant-v1.0.56-Windows-Setup.exe) | [下载 ZIP](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.56/Illustrator-AI-Assistant-v1.0.56-macOS.zip) |
+
+在助手的「设置 → 连接 → 软件版本与自动更新」中选择「检查更新」。也可以点击上方版本号查看使用说明和全部附件。
+
+## 使用提示
+
+- Photoshop 智能分层使用 Ming。AI 看图规划还需本机 Qwen3-VL-8B，也可直接输入中文提示词或在原图上框选。
+- Illustrator 支持从选中的矢量和位图建模，换角度后可将当前机位图重新描摹为可编辑路径。
+- 本地模型与推理环境需另行配置。Windows 已完成部分实机测试。macOS 安装包已构建，未在 Mac 上实测。
