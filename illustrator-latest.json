@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "illustrator",
-  "version": "1.0.56",
-  "tag": "ai-v1.0.56",
-  "publishedAt": "2026-12-14T17:49:20.904Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.56",
-  "notes": "Illustrator AI 助手 v1.0.56\n- 可载入选中的矢量、链接位图或嵌入位图，使用混元生成 3D 模型，调整角度和透视后将机位图重新描摹为可编辑路径。\n- 修复跨文档复制选区时报错，以及照片透明窄边导致自动抠图跳过的问题。\n- 本地 AI 模型与运行环境需另行配置。Windows 已实测选区导出和 AI 文件重开编辑。macOS 包已构建，未在 Mac 实机验证。",
+  "version": "1.0.57",
+  "tag": "ai-v1.0.57",
+  "publishedAt": "2026-12-14T18:55:20.936Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.57",
+  "notes": "Illustrator AI 助手 1.0.57 · 本地模型一键安装\n在「设置 → 本地模型」中选择模型，支持 Unlimited-SVG、Zero123++、混元建模和贴图、抠图与 Qwen 生图。\n两端共用模型目录和安装记录。选择「混元 3D · 智能贴图」会自动准备建模、Paint 和 Delight。可单独安装 BiRefNet 抠图。\n安装包不含大模型。首次安装需联网，自动准备运行环境和依赖。Ming 需 Windows x64 和支持 CUDA 13 的 NVIDIA 显卡。完整贴图与 Illustrator 本地矢量生成等功能需要 NVIDIA 显卡。macOS 未实机验证，不支持上述 CUDA 功能。",
   "assets": {
     "macos": {
-      "filename": "Illustrator-AI-Assistant-v1.0.56-macOS.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.56/Illustrator-AI-Assistant-v1.0.56-macOS.zip",
-      "bytes": 108901872,
-      "sha256": "6a2d28043ef0901c4c41ef9cf4f7c841f2627ec02cd0f541cb0612cfabfc8421"
+      "filename": "Illustrator-AI-Assistant-v1.0.57-macOS.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.57/Illustrator-AI-Assistant-v1.0.57-macOS.zip",
+      "bytes": 108957251,
+      "sha256": "37a07c654a5ddf8e30373c1b2b81f2bf191d621b1ee7e1152431b5abf881991f"
     },
     "win64": {
-      "filename": "Illustrator-AI-Assistant-v1.0.56-Windows-Setup.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.56/Illustrator-AI-Assistant-v1.0.56-Windows-Setup.exe",
-      "bytes": 46250666,
-      "sha256": "7febaa2c40b18fb01218f79a88000ce324d5764cb419a948d124e1a80247250e"
+      "filename": "Illustrator-AI-Assistant-v1.0.57-Windows-Setup.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.57/Illustrator-AI-Assistant-v1.0.57-Windows-Setup.exe",
+      "bytes": 46287417,
+      "sha256": "6fa1fce1497760e847c9433a293c10f65212558bfcdc91a5cd685c667219efb8"
     }
   }
 }
