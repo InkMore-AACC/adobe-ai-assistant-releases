@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "product": "photoshop",
-  "version": "0.9.37",
-  "tag": "ps-v0.9.37",
-  "publishedAt": "2026-12-14T18:55:20.821Z",
-  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.37",
-  "notes": "Photoshop AI 助手 0.9.37 · 本地模型一键安装\n在「设置 → 本地 AI 环境与模型」中安装 Ming。中文提示词与框选只需 Ming，选择「AI 看图规划分层」会自动配齐 Ming 和 Qwen3-VL 视觉模型。MoGe-2 权重限非商业使用。\n两端共用模型目录和安装记录。选择「混元 3D · 智能贴图」会自动准备建模、Paint 和 Delight。可单独安装 BiRefNet 抠图。\n安装包不含大模型。首次安装需联网，自动准备运行环境和依赖。Ming 需 Windows x64 和支持 CUDA 13 的 NVIDIA 显卡。完整贴图与 Illustrator 本地矢量生成等功能需要 NVIDIA 显卡。macOS 未实机验证，不支持上述 CUDA 功能。",
+  "version": "0.9.38",
+  "tag": "ps-v0.9.38",
+  "publishedAt": "2026-12-15T02:16:14.554Z",
+  "releaseUrl": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.38",
+  "notes": "Photoshop AI 助手 0.9.38 · CEP 面板兼容性更新\n修复面板在本地存储受限时按钮失效的问题。临时保存期间请留意未同步的草稿。\n针对 PS 2021 用户反馈的闪白，CEP 主面板改用软件渲染。独立工作室、Photoshop 本身和本地模型的 GPU 设置不变。原始机器的闪白未在本地复现。\n新增启动阶段日志，便于区分启动中断与绘制异常。升级后请完全退出并重新打开 Photoshop。",
   "assets": {
     "win64": {
-      "filename": "Photoshop-AI-Assistant-Setup-v0.9.37-win64.exe",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.37/Photoshop-AI-Assistant-Setup-v0.9.37-win64.exe",
-      "bytes": 46530171,
-      "sha256": "c65cd011b2362ae0ecb2e68545e720cef86c60b2cbb25966e6f1037885e44224"
+      "filename": "Photoshop-AI-Assistant-Setup-v0.9.38-win64.exe",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.38/Photoshop-AI-Assistant-Setup-v0.9.38-win64.exe",
+      "bytes": 46531683,
+      "sha256": "3261202486b0880bc90e14955645bedcd15802c842bda19d723d86cddec43ede"
     },
     "macos": {
-      "filename": "Photoshop-AI-Assistant-v0.9.37-macos.zip",
-      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.37/Photoshop-AI-Assistant-v0.9.37-macos.zip",
-      "bytes": 123874157,
-      "sha256": "41e193cb04dc0072f199441bbc1f61f1fe3a8687e67d24c336deca51511e8690"
+      "filename": "Photoshop-AI-Assistant-v0.9.38-macos.zip",
+      "url": "https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.38/Photoshop-AI-Assistant-v0.9.38-macos.zip",
+      "bytes": 123876938,
+      "sha256": "8b68023337a6bf2e7593621688c76feb985ed516f154a0fe549ffe279b42fde9"
     }
   }
 }

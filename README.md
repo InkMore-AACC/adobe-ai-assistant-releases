@@ -6,7 +6,7 @@
 
 | 助手 | Windows x64 | macOS |
 | --- | --- | --- |
-| [Photoshop AI 助手 v0.9.37](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.37) | [下载安装程序](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.37/Photoshop-AI-Assistant-Setup-v0.9.37-win64.exe) | [下载 ZIP](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.37/Photoshop-AI-Assistant-v0.9.37-macos.zip) |
+| [Photoshop AI 助手 v0.9.38](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ps-v0.9.38) | [下载安装程序](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.38/Photoshop-AI-Assistant-Setup-v0.9.38-win64.exe) | [下载 ZIP](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ps-v0.9.38/Photoshop-AI-Assistant-v0.9.38-macos.zip) |
 | [Illustrator AI 助手 v1.0.57](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/tag/ai-v1.0.57) | [下载安装程序](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.57/Illustrator-AI-Assistant-v1.0.57-Windows-Setup.exe) | [下载 ZIP](https://github.com/InkMore-AACC/adobe-ai-assistant-releases/releases/download/ai-v1.0.57/Illustrator-AI-Assistant-v1.0.57-macOS.zip) |
 
 在助手的「设置 → 连接 → 软件版本与自动更新」中选择「检查更新」。也可以点击上方版本号查看使用说明和全部附件。
